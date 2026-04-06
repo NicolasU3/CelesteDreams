@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crear Producto</title>
+</head>
+<body>
+
+<h2>Nuevo Producto</h2>
+
+<form id="formProducto" enctype="multipart/form-data">
+    <input type="text" name="nombre" placeholder="Nombre" required><br><br>
+    <input type="number" name="precio" placeholder="Precio" required><br><br>
+    <input type="number" name="stock" placeholder="Stock" required><br><br>
+    <input type="file" name="imagen" accept="image/*" required><br><br>
+    <button type="submit">Guardar</button>
+</form>
+
+<p id="mensaje"></p>
+
+<script src="js/producto.js"></script>
+
+</body>
+</html>
