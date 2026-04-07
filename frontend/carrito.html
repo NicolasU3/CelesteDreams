@@ -1,7 +1,21 @@
-<h1>Carrito</h1>
-<ul id="lista"></ul>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Carrito</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
 
-<script>
-let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
-document.getElementById('lista').innerHTML = carrito.map(id => `<li>Producto ${id}</li>`).join('');
-</script>
+<h1>🛒 Carrito de Compras</h1>
+
+<div id="carrito"></div>
+
+<h2 id="total"></h2>
+
+<button onclick="vaciarCarrito()">Vaciar carrito</button>
+<a href="catalogo.html">← Seguir comprando</a>
+
+<script src="js/carrito.js"></script>
+
+</body>
+</html>

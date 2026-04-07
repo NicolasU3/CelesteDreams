@@ -2,21 +2,27 @@
 <html>
 <head>
     <title>Registro</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-<h2>Registro de Usuario</h2>
+<div class="auth-container">
+    <div class="auth-card">
+        <h2>Crear cuenta</h2>
 
-<form id="formRegistro">
-    <input type="text" id="nombre" placeholder="Nombre" required><br><br>
-    <input type="email" id="email" placeholder="Email" required><br><br>
-    <input type="password" id="password" placeholder="Contraseña" required><br><br>
-    <button type="submit">Registrarse</button>
-</form>
+        <form id="formRegistro">
+            <input type="text" id="nombre" placeholder="Nombre completo" required>
+            <input type="email" id="email" placeholder="Correo electrónico" required>
+            <input type="password" id="password" placeholder="Contraseña" required>
+            <button type="submit">Registrarse</button>
+        </form>
 
-<p id="mensaje"></p>
+        <p id="mensaje"></p>
+
+        <a href="login.html">Ya tengo cuenta</a>
+    </div>
+</div>
 
 <script src="js/register.js"></script>
 
 </body>
-</html>

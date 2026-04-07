@@ -2,17 +2,24 @@
 <html>
 <head>
     <title>Catálogo</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-<h1>Catálogo de Productos</h1>
+<div class="catalogo-container">
 
-<a href="carrito.html">Ver carrito</a>
-<button onclick="logout()">Cerrar sesión</button>
+    <div class="header">
+        <h1>🛒 Tienda</h1>
+        <div>
+            <a href="carrito.html">Carrito</a>
+            <button onclick="logout()">Salir</button>
+        </div>
+    </div>
 
-<div id="productos"></div>
+    <div id="productos"></div>
+
+</div>
 
 <script src="js/catalogo.js"></script>
 
 </body>
-</html>

@@ -2,20 +2,26 @@
 <html>
 <head>
     <title>Login</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-<h2>Iniciar Sesión</h2>
+<div class="auth-container">
+    <div class="auth-card">
+        <h2>Iniciar sesión</h2>
 
-<form id="formLogin">
-    <input type="email" id="email" placeholder="Email" required><br><br>
-    <input type="password" id="password" placeholder="Contraseña" required><br><br>
-    <button type="submit">Ingresar</button>
-</form>
+        <form id="formLogin">
+            <input type="email" id="email" placeholder="Correo electrónico" required>
+            <input type="password" id="password" placeholder="Contraseña" required>
+            <button type="submit">Entrar</button>
+        </form>
 
-<p id="mensaje"></p>
+        <p id="mensaje"></p>
+
+        <a href="register.html">Crear cuenta</a>
+    </div>
+</div>
 
 <script src="js/login.js"></script>
 
 </body>
-</html>

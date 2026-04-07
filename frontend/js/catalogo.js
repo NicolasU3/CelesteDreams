@@ -14,12 +14,15 @@ fetch('/api/productos')
         data.forEach(p => {
             const div = document.createElement('div');
 
-                    div.innerHTML = `
+                div.classList.add('card');
+
+                div.innerHTML = `
+                    <img src="/uploads/${p.imagen}">
                     <h3>${p.nombre}</h3>
-                    <img src="/uploads/${p.imagen}" width="150">
-                    <p>Precio: $${p.precio}</p>
-                    <p>Stock: ${p.stock}</p>
-                    <button onclick="agregarCarrito(${p.id})">Agregar al carrito</button>
+                    <p>$${p.precio}</p>
+                    <button onclick='agregarCarrito(${JSON.stringify(p)})'>
+                        Agregar
+                    </button>
                 `;
 
             contenedor.appendChild(div);
@@ -27,9 +30,17 @@ fetch('/api/productos')
     });
 
 // Agregar al carrito
-function agregarCarrito(id) {
+function agregarCarrito(producto) {
     let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
-    carrito.push(id);
+
+    const existe = carrito.find(p => p.id === producto.id);
+
+    if (existe) {
+        existe.cantidad++;
+    } else {
+        carrito.push({ ...producto, cantidad: 1 });
+    }
+
     localStorage.setItem('carrito', JSON.stringify(carrito));
     alert('Producto agregado al carrito');
 }
